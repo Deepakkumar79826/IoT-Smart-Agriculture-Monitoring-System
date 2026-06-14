@@ -1,0 +1,10 @@
+# config/settings.py
+
+SOIL_MOISTURE_THRESHOLD = 40
+HIGH_TEMPERATURE_THRESHOLD = 38
+LOW_WATER_LEVEL_THRESHOLD = 20
+
+CSV_FILE = "data/agriculture_data.csv"
+ALERT_FILE = "outputs/alerts.log"
+
+DATA_GENERATION_INTERVAL = 5
